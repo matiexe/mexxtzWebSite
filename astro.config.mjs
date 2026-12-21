@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://mexxtz.dev',
-  output: 'server',
+  output: 'static',
   adapter: vercel(),
   integrations: [react()],
   vite: {

@@ -1,9 +1,9 @@
 export const SITE_CONFIG = {
   name: 'mexxtz.dev',
   domain: 'https://mexxtz.dev',
-  description: 'Desarrollo web a medida, automatización de procesos e inteligencia artificial para empresas y emprendedores.',
+  description: 'Desarrollo web a medida, automatización de procesos e inteligencia artificial para empresas y emprendedores en Argentina y LATAM. Cotizá hoy.',
   tagline: 'Ideas · Código · Resultados',
-  headline: 'Convertimos tus ideas en productos digitales que generan resultados.',
+  headline: 'Desarrollo web a medida, automatización e IA para convertir tus ideas en resultados.',
   subheadline: 'Desarrollo web, automatización e inteligencia artificial para empresas y emprendedores que quieren crecer.',
   author: 'mexxtz',
   social: {
